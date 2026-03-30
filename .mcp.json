@@ -1,0 +1,1 @@
+{"mcpServers":{"google-workspace":{"command":"npx","args":["-y","google-workspace-mcp","serve"],"env":{}}}}
